@@ -1,22 +1,34 @@
-## Hi there 👋
+# Hi, I'm Shazin 👋
 
-Lead Data Analyst with around 3.5 years of experience in Ernst & Young, leveraging advanced analytical techniques, statistical modeling, and data visualization to drive business insights and decision-making. Proficient in SQL, Python, Excel, and Power BI, with a strong background in data extraction, cleaning, and transformation.
+**Data & Analytics Engineer** based in Riyadh, Saudi Arabia.
 
-## Skills
+I have 5+ years of experience in data analytics, audit analytics, reporting automation and business intelligence across banking, Big 4 audit and real estate. I build Alteryx and SQL data pipelines, automated data validation and reconciliation checks, and Tableau and Power BI dashboards for finance, audit and leadership stakeholders. I'm currently deepening my data engineering skills with Databricks and PySpark.
 
-▶️Data Analysis: Expertise in data cleaning and exploratory data analysis (EDA).
+## 🔧 What I do now
 
-▶️Statistical Analysis: Knowledge of statistical methods for hypothesis testing and drawing insights from data.
+**Data and Analytics Engineer at Ejada (client: Arab National Bank)**
 
-▶️Tools & Technologies: Proficient in Python (Pandas, NumPy), SQL, Excel, Tableau, and Power BI for data manipulation and visualization.
+- Building an enterprise Balanced Scorecard in Tableau that tracks 21 financial and performance KPIs
+- Automating the scorecard's data processing and reporting pipeline with Alteryx workflows, macros and analytic apps
+- Automating incentive processing for 6 retail banking products, saving 5+ hours of manual reporting per product each month
 
-▶️Data Visualization: Ability to create insightful and interactive visualizations using tools like Power BI.
+## 📌 Previously
 
-▶️Machine Learning: Familiar with basic machine learning algorithms for predictive analysis with tools like scikit-learn.
+**Lead Data Analyst at EY**: built automated SQL and Alteryx data validation and reconciliation for financial audits, supported an Alteryx-to-Databricks migration using PySpark, and managed a team of 4 analysts. Recognized with the EY SPOT Award for exceptional client service.
 
-▶️Communication: Skilled at presenting data insights in a clear and actionable manner for stakeholders.
+## 🧰 Tech stack
 
-📫 How to reach me : https://www.linkedin.com/in/shazin-pulat/
-✉️ shazinsherif@gmail.com
+- **Data engineering & automation:** Alteryx · Databricks · PySpark · SQL · Python (Pandas, NumPy)
+- **BI & visualization:** Tableau · Power BI (DAX, Power Query) · Excel · Power Automate · Power Apps
+- **Cloud:** Microsoft Azure
 
+## 🎓 Certifications
 
+- Databricks Certified Data Engineer Associate
+- Salesforce Certified Tableau Data Analyst
+- Alteryx Designer Advanced
+- Altair Machine Learning Professional
+
+## 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/shazin-pulat/)
